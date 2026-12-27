@@ -1,0 +1,6 @@
+{
+  "name": "CareSpark Healthcare Analytics",
+  "description": "Clinical Decision Support and Big Data Pipeline Simulator for predictive healthcare analytics using Apache Spark and Hadoop HDFS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
